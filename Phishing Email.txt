@@ -1,0 +1,15 @@
+From: support@apple-secure.com
+Subject: Urgent! Your Apple ID has been locked
+
+Dear User,
+
+We've noticed suspicious activity in your Apple ID. Please click the link below to verify your account and secure your data.
+
+👉 https://apple.verify-user-login.com
+
+If you don’t act within 24 hours, your account will be permanently disabled.
+
+Thank you,
+Apple Security Team
+
+Attachment: AppleSecure.doc
